@@ -4,10 +4,10 @@ export function initPortfolio() {
     const section = document.querySelector('#portfolio');
 
     const projects = [
-        { title: 'E-Commerce', cat: 'E-Commerce', image: '/Doozee • Instagram.jpg' },
-        { title: 'Protfolio', cat: 'Protfolio', image: '/Agenda chart infographic _ Premium Vector.jpg' },
-        { title: 'Custom Wesite', cat: 'Custom Wesite', image: '/Creative Landing Page for Car Painting & Repair_ UI_UX Inspiration.jpg' },
-        { title: 'Business Website', cat: 'Business Website', image: '/download.jpg' }
+        { title: 'E-Commerce', cat: 'E-Commerce', image: 'https://mgabrcunayvbrbekuaxg.supabase.co/storage/v1/object/public/soda/zyntek-ecommerce.jfif' },
+        { title: 'Protfolio', cat: 'Protfolio', image: 'https://mgabrcunayvbrbekuaxg.supabase.co/storage/v1/object/public/soda/Agenda%20chart%20infographic%20_%20Premium%20Vector.jfif' },
+        { title: 'Custom Wesite', cat: 'Custom Wesite', image: 'https://mgabrcunayvbrbekuaxg.supabase.co/storage/v1/object/public/soda/Creative%20Landing%20Page%20for%20Car%20Painting%20&%20Repair_%20UI_UX%20Inspiration.jfif' },
+        { title: 'Business Website', cat: 'Business Website', image: 'https://mgabrcunayvbrbekuaxg.supabase.co/storage/v1/object/public/soda/download.jfif' }
     ];
 
     const gridHtml = projects.map(p => `

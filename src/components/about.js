@@ -27,7 +27,7 @@ export function initAbout() {
       </div>
       <div class="about-visual">
          <div class="visual-placeholder">
-            <img src='/zyntek-protfolio.jpg'>
+            <img src='https://mgabrcunayvbrbekuaxg.supabase.co/storage/v1/object/public/soda/zyntek-protfolio.jpg'>
             <div class="glow-orb"></div>
          </div>
       </div>
